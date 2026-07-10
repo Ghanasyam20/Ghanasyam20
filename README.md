@@ -113,7 +113,7 @@ class Ghanasyam:
 
 # Featured Projects
 
-## 🍷 Mishler Wine House
+## Mishler Wine House
 
 > Machine learning pipeline for predicting wine quality using physicochemical attributes such as acidity, pH, and sugar levels.
 
@@ -124,18 +124,19 @@ Developed a predictive ML model trained on structured wine datasets to objective
 
 ---
 
-## 🏠 Mishler Homes Ltd.
+## Clozest
 
-> Real estate platform connecting buyers, sellers, and renters through a streamlined digital workflow.
+> AI-powered digital wardrobe that helps users organize their clothing, discover outfits, and make better use of what they already own.
 
-Built a web-based property management and listing system designed to reduce transaction friction, simplify property discovery, and minimize dependency on intermediaries.
+Built a full-stack web application that transforms a personal wardrobe into an intelligent digital closet. Users can catalog clothing, receive AI-assisted outfit recommendations, and manage their wardrobe through a modern, responsive interface designed for everyday use.
 
 **Tech Stack:**
-`PHP` `MySQL` `HTML` `CSS` `JavaScript`
+`Next.js` `TypeScript` `FastAPI` `Python` `PostgreSQL` `Prisma` `Supabase` `Tailwind CSS`
 
 ---
 
-## 📋 AttendX — AI Attendance System
+
+## AttendX — AI Attendance System
 
 > AI-powered classroom attendance system using real-time face recognition.
 
