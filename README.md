@@ -38,11 +38,11 @@ class Ghanasyam:
         return "Build systems that solve real problems."
 ```
 
-* 🎓 Master's Student at **CUSAT**
-* 💻 Focused on full-stack development and AI-powered systems
-* 🌱 Exploring backend engineering, ML workflows, and scalable architecture
-* 🛠️ Passionate about building practical products with real-world impact
-* 📍 Kerala, India
+*  Master's Student at **CUSAT**
+*  Focused on full-stack development and AI-powered systems
+*  Exploring backend engineering, ML workflows, and scalable architecture
+*  Passionate about building practical products with real-world impact
+*  Kerala, India
 
 ---
 
@@ -54,7 +54,7 @@ class Ghanasyam:
   <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-0A0A0A?style=for-the-badge&logo=firefox-browser&logoColor=white" />
 </a>
 
-<br><br>
+<br>
 
 > A curated showcase of my projects, development work, technical interests, and creative experiments.
 
