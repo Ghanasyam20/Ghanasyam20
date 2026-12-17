@@ -16,29 +16,7 @@
 
 # About Me
 
-```python
-class Ghanasyam:
-    def __init__(self):
-        self.role = "Master's Student @ CUSAT"
-
-        self.interests = [
-            "Full-Stack Development",
-            "Artificial Intelligence",
-            "Backend Systems",
-            "Machine Learning"
-        ]
-
-        self.current_focus = [
-            "Scalable Web Applications",
-            "AI-powered Systems",
-            "System Design"
-        ]
-
-    def philosophy(self):
-        return "Build systems that solve real problems."
-```
-
-*  Master's Student at **CUSAT**
+*  Pursuing MSc Computer Science with Specialization in Artificial Intelligence at **CUSAT**
 *  Focused on full-stack development and AI-powered systems
 *  Exploring backend engineering, ML workflows, and scalable architecture
 *  Passionate about building practical products with real-world impact
